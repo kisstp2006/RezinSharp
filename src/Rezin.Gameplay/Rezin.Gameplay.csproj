@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\Rezin.Foundation\Rezin.Foundation.csproj" />
+    <ProjectReference Include="..\Rezin.Reflection\Rezin.Reflection.csproj" />
+    <ProjectReference Include="..\Rezin.Core\Rezin.Core.csproj" />
+    <ProjectReference Include="..\Rezin.Physics\Rezin.Physics.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+</Project>

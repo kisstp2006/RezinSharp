@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/samples/">
+    <Project Path="samples/Rezin.Sandbox/Rezin.Sandbox.csproj" />
+    <Project Path="samples/Rezin.Sandbox3D/Rezin.Sandbox3D.csproj" />
+    <Project Path="samples/Rezin.SandboxPhysics/Rezin.SandboxPhysics.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/Rezin.Core/Rezin.Core.csproj" />
+    <Project Path="src/Rezin.Foundation/Rezin.Foundation.csproj" />
+    <Project Path="src/Rezin.Gameplay/Rezin.Gameplay.csproj" />
+    <Project Path="src/Rezin.Physics/Rezin.Physics.csproj" />
+    <Project Path="src/Rezin.Reflection/Rezin.Reflection.csproj" />
+    <Project Path="src/Rezin.Rendering/Rezin.Rendering.csproj" />
+  </Folder>
+</Solution>
